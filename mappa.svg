@@ -1,50 +1,46 @@
 <svg viewBox="0 0 800 600" width="100%" height="100%" xmlns="http://www.w3.org/2000/svg">
 
-  <!-- Terreno -->
+  <!-- LAYER 1: TERRENO (Prato verde) -->
   <g id="layer-terreno">
     <rect x="0" y="0" width="800" height="600" fill="#7ec850" />
   </g>
 
-  <!-- Percorsi -->
+  <!-- LAYER 2: PERCORSI PEDONALI -->
   <g id="layer-percorsi">
     <!-- Percorso orizzontale principale -->
-    <rect id="percorso-orizzontale" x="40"  y="280" width="720" height="40" fill="#e2e8f0" rx="20" />
+    <rect id="percorso-orizzontale" x="50"  y="270" width="700" height="60" fill="#d1d5db" rx="4" />
     <!-- Percorso verticale sinistro -->
-    <rect id="percorso-ovest" x="180" y="60"  width="40"  height="500" fill="#e2e8f0" rx="20" />
+    <rect id="percorso-ovest" x="180" y="80"  width="50"  height="440" fill="#d1d5db" rx="4" />
     <!-- Percorso verticale destro -->
-    <rect id="percorso-est" x="580" y="60"  width="40"  height="500" fill="#e2e8f0" rx="20" />
-    <!-- Collegamento biblioteca -->
-    <rect id="percorso-nord" x="220" y="120" width="360" height="40" fill="#e2e8f0" rx="20" />
-    <!-- Collegamento laboratori e mensa -->
-    <rect id="percorso-sud" x="220" y="440" width="360" height="40" fill="#e2e8f0" rx="20" />
+    <rect id="percorso-est"    x="570" y="80"  width="50"  height="440" fill="#d1d5db" rx="4" />
   </g>
 
-  <!-- Edifici -->
+  <!-- LAYER 3: EDIFICI DEL CAMPUS -->
   <g id="layer-edifici">
 
     <g id="edificio-uffici" onclick="selezionaDaMappa(this.id)">
-      <rect x="60" y="80" width="200" height="120" fill="#3b82f6" rx="8" />
-      <text class="label" x="160" y="140">Uffici</text>
-    </g>
-
-    <g id="edificio-biblioteca" onclick="selezionaDaMappa(this.id)">
-      <rect x="420" y="80" width="240" height="120" fill="#8b5cf6" rx="8" />
-      <text class="label" x="540" y="140">Biblioteca</text>
+      <rect x="70" y="80" width="100" height="140" fill="#1e3a8a" rx="6" />
+      <text x="120" y="150" class="label">Uffici</text>
     </g>
 
     <g id="edificio-aule" onclick="selezionaDaMappa(this.id)">
-      <rect x="60" y="400" width="220" height="140" fill="#f59e0b" rx="8" />
-      <text class="label" x="170" y="470">Aule</text>
+      <rect x="70" y="380" width="100" height="140" fill="#2563eb" rx="6" />
+      <text x="120" y="450" class="label">Aule</text>
     </g>
 
     <g id="edificio-laboratori" onclick="selezionaDaMappa(this.id)">
-      <rect x="340" y="400" width="200" height="140" fill="#06b6d4" rx="8" />
-      <text class="label" x="440" y="470">Laboratori</text>
+      <rect x="630" y="80" width="100" height="140" fill="#7c3aed" rx="6" />
+      <text x="680" y="150" class="label">Laboratori</text>
     </g>
 
     <g id="edificio-mensa" onclick="selezionaDaMappa(this.id)">
-      <rect x="580" y="400" width="160" height="140" fill="#ec4899" rx="8" />
-      <text class="label" x="660" y="470">Mensa</text>
+      <rect x="240" y="180" width="140" height="80" fill="#ea580c" rx="6" />
+      <text x="310" y="220" class="label">Mensa</text>
+    </g>
+
+    <g id="edificio-palestra" onclick="selezionaDaMappa(this.id)">
+      <rect x="630" y="380" width="100" height="140" fill="#dc2626" rx="6" />
+      <text x="680" y="450" class="label">Palestra</text>
     </g>
 
   </g>
@@ -52,14 +48,14 @@
   <!-- LAYER SNODI STRADALI E DI ACCESSO -->
   <g id="layer-snodi">
     <!-- Snodi di accesso ortogonali agli edifici -->
-    <circle id="snodo-uffici"       cx="200" cy="140" r="4" fill="#dc2626" />
-    <circle id="snodo-biblioteca"   cx="600" cy="140" r="4" fill="#dc2626" />
-    <circle id="snodo-aule"         cx="200" cy="460" r="4" fill="#dc2626" />
-    <circle id="snodo-laboratori"   cx="440" cy="460" r="4" fill="#dc2626" />
-    <circle id="snodo-mensa"        cx="600" cy="460" r="4" fill="#dc2626" />
+    <circle id="snodo-uffici"       cx="205" cy="150" r="4" fill="#dc2626" />
+    <circle id="snodo-aule"         cx="205" cy="430" r="4" fill="#dc2626" />
+    <circle id="snodo-mensa"        cx="310" cy="300" r="4" fill="#dc2626" />
+    <circle id="snodo-laboratori"   cx="595" cy="150" r="4" fill="#dc2626" />
+    <circle id="snodo-palestra"     cx="595" cy="450" r="4" fill="#dc2626" />
     <!-- Snodi situati agli incroci stradali principali -->
-    <circle id="snodo-incrocio-ovest" cx="200" cy="300" r="4" fill="#0284c7" />
-    <circle id="snodo-incrocio-est"   cx="600" cy="300" r="4" fill="#0284c7" />
+    <circle id="snodo-incrocio-ovest" cx="205" cy="300" r="4" fill="#0284c7" />
+    <circle id="snodo-incrocio-est"   cx="595" cy="300" r="4" fill="#0284c7" />
   </g>
 
 </svg>
