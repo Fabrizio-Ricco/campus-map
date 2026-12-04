@@ -53,6 +53,11 @@ select {
   pointer-events: none;
 }
 
+/* Regola: commenta o decommenta display per mostrare/nascondere gli snodi */
+#layer-snodi {
+  /* display: none; */
+}
+
 /* Evidenziazione simmetrica */
 .selezionato-da rect {
   fill: #16a34a !important; /* Verde per Partenza */
